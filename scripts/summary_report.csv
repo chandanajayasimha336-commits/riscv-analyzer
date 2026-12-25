@@ -1,0 +1,4 @@
+Workload,SC_Cycles,Pipe_Cycles,SC_CPI,Pipe_CPI,Stalls,Flushes,Execution_Speedup
+ALU-Heavy,8,14,1.14,2.0,0,0,2.04
+Hazard-Heavy,8,14,1.14,2.0,1,0,2.04
+Branch-Heavy,8,14,1.14,2.0,0,2,2.04
