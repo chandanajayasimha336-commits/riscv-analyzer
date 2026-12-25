@@ -1,0 +1,2 @@
+architecture,cycles,instructions,stalls,flushes
+pipelined,14,7,1,2
